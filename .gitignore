@@ -1,0 +1,40 @@
+# Datasets
+dataset/
+
+# ML model weights
+models/
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.ckpt
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+uploads/
+temp/
+
+# System files
+.DS_Store
+Thumbs.db
+
+/documentation/screenshots/
+/documentation/benchmarks/
+/documentation/graphs/
