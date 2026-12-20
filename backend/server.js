@@ -185,7 +185,7 @@ const startServer = async () => {
 
     await connectDB();
 
-    app.listen(PORT, "127.0.0.1", () => {
+    app.listen(process.env.PORT || PORT, "0.0.0.0", () => {
         console.log("==============================");
         console.log("Defectra Backend Started");
         console.log(`Port: ${PORT}`);
