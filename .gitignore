@@ -38,3 +38,6 @@ Thumbs.db
 /documentation/screenshots/
 /documentation/benchmarks/
 /documentation/graphs/
+
+!backend/models/
+!backend/models/**
